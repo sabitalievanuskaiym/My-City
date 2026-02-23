@@ -1,0 +1,82 @@
+<resources>
+    <string name="state_name">Мой Бишкек</string>
+    <string name="recommendations_text">Рекомендации</string>
+    <string name="recommended_place">Рекомендуемое место</string>
+
+    <string name="back_button">Назад</string>
+
+    <string name="app_name">My City: Bishkek</string>
+    <string name="coffee_shops">Кофейни</string>
+    <string name="restaurants">Рестораны</string>
+    <string name="kid_places">Для детей</string>
+    <string name="parks">Парки</string>
+    <string name="shopping_centers">Торговые центры</string>
+
+    <string name="categories_text">Категории</string>
+
+    <string name="coffe_shop_title_1">Sierra Coffee</string>
+    <string name="coffe_shop_detail_1">
+        Популярная кофейня с отличным выбором местной обжарки. Идеальное место для работы с ноутбуком или утреннего кофе.
+    </string>
+    <string name="coffe_shop_title_2">Adriano Coffee</string>
+    <string name="coffe_shop_detail_2">
+        Уютная атмосфера в самом центре города. Славится своими десертами и стильным интерьером.
+    </string>
+    <string name="coffe_shop_title_3">Бублик</string>
+    <string name="coffe_shop_detail_3">
+        Место с неповторимым домашним уютом, где всегда пахнет свежей выпечкой и отличным кофе.
+    </string>
+
+    <string name="restaurant_title_1">Нават</string>
+    <string name="restaurant_detail_1">
+        Чайхана в национальном стиле. Здесь можно попробовать лучшие блюда кыргызской кухни в красивой обстановке.
+    </string>
+    <string name="restaurant_title_2">Фаиза</string>
+    <string name="restaurant_detail_2">
+        Легендарное заведение Бишкека. Обязательно к посещению для тех, кто хочет попробовать настоящий лагман.
+    </string>
+    <string name="restaurant_title_3">Арзу</string>
+    <string name="restaurant_detail_3">
+        Классический ресторан с богатым меню восточной и европейской кухни, подходящий для семейных ужинов.
+    </string>
+
+    <string name="kid_friendly_place_title_1">Luna Park</string>
+    <string name="kid_friendly_place_detail_1">
+        Парк аттракционов в центре города с множеством каруселей и игровых зон для детей всех возрастов.
+    </string>
+    <string name="kid_friendly_place_title_2">Magic City</string>
+    <string name="kid_friendly_place_detail_2">
+        Огромный развлекательный центр с батутами, лабиринтами и игровыми автоматами.
+    </string>
+    <string name="kid_friendly_place_title_3">Аквапарк Ала-Тоо</string>
+    <string name="kid_friendly_place_detail_3">
+        Отличное место для семейного отдыха с водными горками и бассейнами.
+    </string>
+
+    <string name="park_title_1">Парк Панфилова</string>
+    <string name="park_detail_1">
+        Исторический парк в центре города с колесом обозрения и тенистыми аллеями.
+    </string>
+    <string name="park_title_2">Бульвар Эркиндик</string>
+    <string name="park_detail_2">
+        Любимое место горожан для неспешных прогулок под вековыми дубами.
+    </string>
+    <string name="park_title_3">Южные ворота (Парк им. Ататюрка)</string>
+    <string name="park_detail_3">
+        Просторная парковая зона на юге города, идеальная для пробежек и отдыха на свежем воздухе.
+    </string>
+
+    <string name="shopping_center_title_1">Asia Mall</string>
+    <string name="shopping_center_detail_1">
+        Один из крупнейших ТЦ города с фуд-кортом, кинотеатром и магазинами мировых брендов.
+    </string>
+    <string name="shopping_center_title_2">Bishkek Park</string>
+    <string name="shopping_center_detail_2">
+        Современный комплекс, где можно совместить шоппинг с отдыхом в развлекательной зоне.
+    </string>
+    <string name="shopping_center_title_3">Dordoi Plaza</string>
+    <string name="shopping_center_detail_3">
+        Премиальный торговый центр с уникальной архитектурой и широким выбором бутиков.
+    </string>
+
+</resources>
